@@ -1,0 +1,8 @@
+from deep_translator import GoogleTranslator
+till = input('Qaysi bir tildan tarjima qilinsin ? (masalan : uz ,en ,ru):')
+tarjima_tili = input("Qaysi tilga tarjima qilinsin? (masalan : en,uz,ru)")
+matn = input("Tarjima qilinadigan matini kiriting")
+tarjima = GoogleTranslator(source=till,target=tarjima_tili).translate(text=matn)
+print("\nTarjima natijasi")
+print("Asl matn",matn)
+print("Tarjima:",tarjima)
